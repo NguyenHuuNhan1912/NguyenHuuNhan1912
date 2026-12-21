@@ -1,80 +1,120 @@
-# Nguyen Huu Nhan
+<!--
+  Profile README for github.com/NguyenHuuNhan1912
+  Before publishing, replace the placeholders (each is used twice below):
+    YOUR-LINKEDIN-HANDLE    -> your LinkedIn profile handle
+    your.email@example.com  -> your email address
+  Stats, languages, activity and snake cards are built daily by .github/workflows/profile-cards.yml
+  and published to the `output` branch. Run that workflow once after the first push.
+-->
 
-**`I am a software engineer`**
+<div align="center">
 
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/hero-mobile.svg">
+  <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/hero.svg" width="100%" alt="Nguyen Huu Nhan, Software Engineer. Frontend-first, building interfaces where every pixel is intentional.">
+</picture>
 
-### Frontend
+<br>
 
-<img align="left" alt="HTML" width="50px" style="padding-right:10px;" src="https://cdn-icons-png.flaticon.com/128/174/174854.png" />
-<img align="left" alt="CSS" width="50px" style="padding-right:10px;" src="https://cdn-icons-png.flaticon.com/128/732/732190.png" />
-<img align="left" alt="JavaScript" width="50px" style="padding-right:10px;" src="https://cdn-icons-png.flaticon.com/128/5968/5968292.png" />
-<img align="left" alt="TypeScript" width="50px" style="padding-right:10px;" src="https://cdn-icons-png.flaticon.com/128/5968/5968381.png" /> 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Martian+Mono&size=16&duration=3000&pause=1200&color=0369A1&center=true&vCenter=true&width=440&height=44&lines=React,+Next.js,+Vue+and+Angular;NestJS,+Express+and+Spring+Boot;Clean+code,+careful+UI,+fast+pages;Always+learning,+always+building.">
+  <img src="https://readme-typing-svg.demolab.com?font=Martian+Mono&size=16&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=440&height=44&lines=React,+Next.js,+Vue+and+Angular;NestJS,+Express+and+Spring+Boot;Clean+code,+careful+UI,+fast+pages;Always+learning,+always+building." alt="React, Next.js, Vue and Angular. NestJS, Express and Spring Boot. Clean code, careful UI, fast pages. Always learning, always building.">
+</picture>
 
+<p>
+  <a href="https://github.com/NguyenHuuNhan1912"><img src="https://komarev.com/ghpvc/?username=NguyenHuuNhan1912&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views"></a>
+  <a href="https://github.com/NguyenHuuNhan1912?tab=followers"><img src="https://img.shields.io/github/followers/NguyenHuuNhan1912?label=Followers&color=8B5CF6&style=flat-square" alt="GitHub followers"></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say%20hello-8B5CF6?style=flat-square" alt="Email"></a>
+</p>
 
-<br/><br/>
+</div>
 
+<img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/divider.svg" width="100%" alt="">
 
-<img align="left" alt="React" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="VueJs" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/vuejs/vuejs-icon.svg" />
-<img align="left" alt="Angular" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/angular/angular-icon.svg" />
-<img align="left" alt="NextJs" width="50px" style="padding-right:10px;" src="https://www.svgrepo.com/show/354113/nextjs-icon.svg" />
+<h3 align="center">About</h3>
 
-<br/><br/>
+<p align="center">
+  Software engineer focused on the frontend, where design meets code.<br>
+  I care about the details people notice and code that stays easy to change.
+</p>
 
+```ts
+const nhan = {
+  role: "Software Engineer",
+  focus: "Frontend Development",
+  backend: ["Node.js", "NestJS", "Spring Boot"],
+  passion: ["Clean Code", "UI/UX", "Performance"],
+  mindset: "Always learning, always building.",
+};
+```
 
-<img align="left" alt="SASS" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" />
-<img align="left" alt="MUI" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" />
-<img align="left" alt="TailwindCSS" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" />
-<img align="left" alt="Antd" width="50px" style="padding-right:10px;" src="https://www.svgrepo.com/show/353401/ant-design.svg" />
-<img align="left" alt="Bootstrap" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/getbootstrap/getbootstrap-icon.svg" />
+<img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/divider.svg" width="100%" alt="">
 
-<br/><br/>
+<h3 align="center">Tech stack</h3>
 
+<h4 align="center">Frontend Development</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="HTML5, CSS3, JavaScript, TypeScript, React">&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs,vue,angular,sass,tailwind" alt="Next.js, Vue.js, Angular, Sass, Tailwind CSS">&nbsp;
+  <img src="https://skillicons.dev/icons?i=materialui,bootstrap,redux" alt="Material UI, Bootstrap, Redux">
+  <br>
+  <sub>HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vue.js, Angular, Sass, Tailwind CSS, Material UI, Ant Design, Bootstrap, TanStack Query, Redux</sub>
+</p>
 
-<img align="left" alt="React Query" width="50px" style="padding-right:10px;" src="https://tanstack.com/images/logos/logo-color-100.png" />
-<img align="left" alt="Redux" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" />
+<h4 align="center">Backend Development</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,java,spring" alt="Node.js, NestJS, Express.js, Java, Spring Boot">
+  <br>
+  <sub>Node.js, NestJS, Express.js, Java, Spring Boot</sub>
+</p>
 
-<br/><br/>
+<h4 align="center">Database &amp; Cloud</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase,firebase" alt="MongoDB, PostgreSQL, MySQL, Supabase, Firebase">
+  <br>
+  <sub>MongoDB, PostgreSQL, MySQL, Supabase, Firebase</sub>
+</p>
 
+<h4 align="center">Tools &amp; Platforms</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab" alt="Git, GitHub, GitLab">&nbsp;
+  <img src="https://skillicons.dev/icons?i=figma,idea,vscode" alt="Figma, IntelliJ IDEA, VS Code">
+  <br>
+  <sub>Git, GitHub, GitLab, Figma, IntelliJ IDEA, VS Code</sub>
+</p>
 
-### Backend
+<h4 align="center">Testing &amp; Project Management</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postman" alt="Postman">
+  <br>
+  <sub>Postman, k6, Jira, OpenProject</sub>
+</p>
 
-<img align="left" alt="NodeJS" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="NestJs" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/nestjs/nestjs-icon.svg" />
-<img align="left" alt="Java" width="50px" style="padding-right:10px;" src="https://cdn-icons-png.flaticon.com/128/5433/5433712.png" /> 
-<img align="left" alt="Java Spring" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" />
-<img align="left" alt="Express" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" /><br/>
-<br/>
+<img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/divider.svg" width="100%" alt="">
 
+<h3 align="center">GitHub activity</h3>
 
-### Database
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/stats.svg" width="400" alt="GitHub stats: stars earned, commits, pull requests, merged pull requests and rank">
+  <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/top-langs.svg" width="400" alt="Most used languages across public repositories">
+  <img src="https://streak-stats.demolab.com?user=NguyenHuuNhan1912&background=09090B&stroke=27272A&ring=8B5CF6&fire=38BDF8&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=38BDF8&sideLabels=A1A1AA&dates=71717A&hide_border=true&border_radius=12&card_height=190" width="400" alt="Contribution streak: total contributions, current streak and longest streak">
+  <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/activity.svg" width="400" alt="Contribution activity over the last year, totalled by week">
+</p>
 
-<img align="left" alt="MongoDB" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
-<img align="left" alt="PostgreSQL" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="MySQL" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" /><br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/snake-dark.svg" width="100%" alt="A snake eating the contribution graph">
+  </picture>
+</p>
 
-<br/>
+<img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/divider.svg" width="100%" alt="">
 
-### Services
+<h3 align="center">Contact</h3>
 
-<img align="left" alt="Git" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="GitHub" width="50px" style="padding-right:10px;" src="https://user-images.githubusercontent.com/67447840/220037637-cff5669e-da0e-45de-98f1-cdf5b67fff26.png" />
-<img align="left" alt="Gitlab" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg" />
-<img align="left" alt="Firebase" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" /><br />
-
-<br/>
-
-### Tools
-
-<img align="left" alt="Postman" width="50px" style="padding-right:10px;" src="https://user-images.githubusercontent.com/67447840/220038329-e5213d83-ec34-4a82-9647-1b70ff8f2bfe.png" />
-<img align="left" alt="Figma" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" />
-<img align="left" alt="Figma" width="50px" style="padding-right:10px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/K6-logo.svg/374px-K6-logo.svg.png?20200330143628" /><br/>
-
-<br/>
-
-### Others
-<img align="left" alt="Jira" width="50px" style="padding-right:10px;" src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" />
-<img align="left" alt="Open Project" width="50px" style="padding-right:10px;" src="https://www.openproject.org/assets/images/press/openproject-logo-centered-blue-background-d7fcb3fb.png" />
-<img align="left" alt="Intellij" width="50px" style="padding-right:10px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/2048px-IntelliJ_IDEA_Icon.svg.png" />
-<img align="left" alt="Intellij" width="50px" style="padding-right:10px;" src="https://img.icons8.com/?size=256&id=9OGIyU8hrxW5&format=png" />
-
+<p align="center">
+  <a href="https://github.com/NguyenHuuNhan1912"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-github.svg" width="210" alt="Follow on GitHub"></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-linkedin.svg" width="210" alt="Connect on LinkedIn"></a>
+  <a href="mailto:your.email@example.com"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-email.svg" width="210" alt="Send an email"></a>
+</p>

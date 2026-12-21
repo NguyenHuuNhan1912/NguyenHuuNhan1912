@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" preserveAspectRatio="none" role="img" aria-label="Section divider">
+<defs>
+<style>
+.run{opacity:0}
+@media (prefers-reduced-motion:no-preference){.run{opacity:1;animation:run 7s cubic-bezier(.45,0,.25,1) infinite}}
+@keyframes run{0%{transform:translateX(-260px)}55%,100%{transform:translateX(1040px)}}
+</style>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" x2="1000"><stop offset="0" stop-color="#3F3F46" stop-opacity="0"/><stop offset=".3" stop-color="#3F3F46"/><stop offset=".5" stop-color="#8B5CF6" stop-opacity=".75"/><stop offset=".7" stop-color="#3F3F46"/><stop offset="1" stop-color="#3F3F46" stop-opacity="0"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".5" stop-color="#38BDF8"/><stop offset=".8" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".15" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="edges"><rect width="1000" height="24" fill="url(#m)"/></mask>
+</defs>
+<path d="M0 12.0H1000" stroke="url(#b)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+<g mask="url(#edges)"><g class="run"><rect x="0" y="11.0" width="220" height="2" fill="url(#r)"/></g></g>
+</svg>
