@@ -1,13 +1,19 @@
 <!--
   Profile README for github.com/NguyenHuuNhan1912
-  Before publishing, replace the placeholders (each is used twice below):
-    YOUR-LINKEDIN-HANDLE    -> your LinkedIn profile handle
+  Before publishing, replace the placeholder (used twice below):
     your.email@example.com  -> your email address
   Stats, languages, activity and snake cards are built daily by .github/workflows/profile-cards.yml
   and published to the `output` branch. Run that workflow once after the first push.
 -->
 
 <div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/portrait-mobile.svg">
+  <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/portrait.svg" width="100%" alt="Pixel portrait of Nguyen Huu Nhan. Frontend-first software engineer.">
+</picture>
+
+<br><br>
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/hero-mobile.svg">
@@ -17,15 +23,15 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Martian+Mono&size=16&duration=3000&pause=1200&color=0369A1&center=true&vCenter=true&width=440&height=44&lines=React,+Next.js,+Vue+and+Angular;NestJS,+Express+and+Spring+Boot;Clean+code,+careful+UI,+fast+pages;Always+learning,+always+building.">
-  <img src="https://readme-typing-svg.demolab.com?font=Martian+Mono&size=16&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=440&height=44&lines=React,+Next.js,+Vue+and+Angular;NestJS,+Express+and+Spring+Boot;Clean+code,+careful+UI,+fast+pages;Always+learning,+always+building." alt="React, Next.js, Vue and Angular. NestJS, Express and Spring Boot. Clean code, careful UI, fast pages. Always learning, always building.">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Martian+Mono&size=16&duration=3000&pause=1200&color=0F766E&center=true&vCenter=true&width=440&height=44&lines=React,+Next.js,+Vue+and+Angular;NestJS,+Express+and+Spring+Boot;Clean+code,+careful+UI,+fast+pages;Always+learning,+always+building.">
+  <img src="https://readme-typing-svg.demolab.com?font=Martian+Mono&size=16&duration=3000&pause=1200&color=2DD4BF&center=true&vCenter=true&width=440&height=44&lines=React,+Next.js,+Vue+and+Angular;NestJS,+Express+and+Spring+Boot;Clean+code,+careful+UI,+fast+pages;Always+learning,+always+building." alt="React, Next.js, Vue and Angular. NestJS, Express and Spring Boot. Clean code, careful UI, fast pages. Always learning, always building.">
 </picture>
 
 <p>
-  <a href="https://github.com/NguyenHuuNhan1912"><img src="https://komarev.com/ghpvc/?username=NguyenHuuNhan1912&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views"></a>
-  <a href="https://github.com/NguyenHuuNhan1912?tab=followers"><img src="https://img.shields.io/github/followers/NguyenHuuNhan1912?label=Followers&color=8B5CF6&style=flat-square" alt="GitHub followers"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say%20hello-8B5CF6?style=flat-square" alt="Email"></a>
+  <a href="https://github.com/NguyenHuuNhan1912"><img src="https://komarev.com/ghpvc/?username=NguyenHuuNhan1912&label=Profile%20views&color=10B981&style=flat-square" alt="Profile views"></a>
+  <a href="https://github.com/NguyenHuuNhan1912?tab=followers"><img src="https://img.shields.io/github/followers/NguyenHuuNhan1912?label=Followers&color=10B981&style=flat-square" alt="GitHub followers"></a>
+  <a href="https://www.facebook.com/nguyenhuunhan.dev"><img src="https://img.shields.io/badge/Facebook-Follow-10B981?style=flat-square" alt="Facebook"></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say%20hello-10B981?style=flat-square" alt="Email"></a>
 </p>
 
 </div>
@@ -98,7 +104,7 @@ const nhan = {
 <p align="center">
   <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/stats.svg" width="400" alt="GitHub stats: stars earned, commits, pull requests, merged pull requests and rank">
   <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/top-langs.svg" width="400" alt="Most used languages across public repositories">
-  <img src="https://streak-stats.demolab.com?user=NguyenHuuNhan1912&background=09090B&stroke=27272A&ring=8B5CF6&fire=38BDF8&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=38BDF8&sideLabels=A1A1AA&dates=71717A&hide_border=true&border_radius=12&card_height=190" width="400" alt="Contribution streak: total contributions, current streak and longest streak">
+  <img src="https://streak-stats.demolab.com?user=NguyenHuuNhan1912&background=09090B&stroke=27272A&ring=10B981&fire=2DD4BF&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=2DD4BF&sideLabels=A1A1AA&dates=71717A&hide_border=true&border_radius=12&card_height=190" width="400" alt="Contribution streak: total contributions, current streak and longest streak">
   <img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/output/activity.svg" width="400" alt="Contribution activity over the last year, totalled by week">
 </p>
 
@@ -115,6 +121,6 @@ const nhan = {
 
 <p align="center">
   <a href="https://github.com/NguyenHuuNhan1912"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-github.svg" width="210" alt="Follow on GitHub"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-linkedin.svg" width="210" alt="Connect on LinkedIn"></a>
+  <a href="https://www.facebook.com/nguyenhuunhan.dev"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-facebook.svg" width="210" alt="Follow on Facebook"></a>
   <a href="mailto:your.email@example.com"><img src="https://raw.githubusercontent.com/NguyenHuuNhan1912/NguyenHuuNhan1912/HEAD/assets/btn-email.svg" width="210" alt="Send an email"></a>
 </p>

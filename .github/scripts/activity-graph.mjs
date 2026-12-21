@@ -17,8 +17,8 @@ const C = {
   text: "#A1A1AA",
   muted: "#71717A",
   grid: "#27272A",
-  blue: "#38BDF8",
-  violet: "#8B5CF6",
+  teal: "#2DD4BF",
+  emerald: "#10B981",
 };
 
 // Plot geometry for a 495 x 190 card (same size as the stats and streak cards).
@@ -143,8 +143,8 @@ function render({ total, weeks }) {
 @keyframes fade{from{opacity:0}to{opacity:1}}
 </style>
 <defs>
-<linearGradient id="stroke" gradientUnits="userSpaceOnUse" x1="${X0}" x2="${X1}" y1="0" y2="0"><stop offset="0" stop-color="${C.blue}"/><stop offset="1" stop-color="${C.violet}"/></linearGradient>
-<linearGradient id="fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${Y0}" y2="${Y1}"><stop offset="0" stop-color="${C.violet}" stop-opacity=".38"/><stop offset="1" stop-color="${C.violet}" stop-opacity="0"/></linearGradient>
+<linearGradient id="stroke" gradientUnits="userSpaceOnUse" x1="${X0}" x2="${X1}" y1="0" y2="0"><stop offset="0" stop-color="${C.teal}"/><stop offset="1" stop-color="${C.emerald}"/></linearGradient>
+<linearGradient id="fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${Y0}" y2="${Y1}"><stop offset="0" stop-color="${C.emerald}" stop-opacity=".38"/><stop offset="1" stop-color="${C.emerald}" stop-opacity="0"/></linearGradient>
 </defs>
 <rect width="${W}" height="${H}" rx="${R}" fill="${C.bg}"/>
 <text x="25" y="35" class="header">Contribution activity</text>
